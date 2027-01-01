@@ -13,9 +13,9 @@ Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar a infraestrutur
 - **Linguagem:** Kotlin
 - **Interface:** Jetpack Compose
 - **Integração:** TDLib
-- **Versão atual:** __[INSERIR VERSÃO]__
-- **Licença:** __[INSERIR LICENÇA]__
-- **Status:** __[INSERIR STATUS DO PROJETO]__
+- **Versão atual:** __1.7.0__
+- **Licença:** __Apache License 2.0__
+- **Status:** __[Stable — Em desenvolvimento contínuo]__
 
 ## 🚀 Releases e downloads
 
