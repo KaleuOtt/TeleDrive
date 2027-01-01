@@ -1,0 +1,27 @@
+TeleDrive
+Created by KaleuOtt
+
+This project incorporates or depends on third-party open-source software:
+
+- TDLib (Telegram Database Library) — Boost Software License 1.0 (BSL-1.0)
+  https://github.com/tdlib/td
+
+- AndroidX (Compose, Activity, Lifecycle, Core, Media3, WorkManager) — Apache License 2.0
+  https://source.android.com/
+
+- Kotlin & kotlinx.coroutines — Apache License 2.0
+  https://github.com/Kotlin/kotlinx.coroutines
+
+- pdfbox-android — Apache License 2.0
+  https://github.com/TomRoush/PdfBox-Android
+
+- Apache Commons Compress — Apache License 2.0
+  https://commons.apache.org/proper/commons-compress/
+
+- XZ for Java (org.tukaani:xz) — Public Domain
+  https://tukaani.org/xz/java.html
+
+- junrar — UnRAR License (extraction/reading only)
+  https://github.com/junrar/junrar
+
+TeleDrive is an independent project and is not affiliated with or endorsed by Telegram.

@@ -1,0 +1,15 @@
+# Copy this file to `local.properties` (Android Studio generates `sdk.dir` automatically).
+# NEVER commit `local.properties` or any `.jks` / `.keystore` signing files!
+
+# 1. Android SDK path (auto-populated by Android Studio):
+# sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# 2. Telegram API developer credentials (https://my.telegram.org > API development tools):
+tg.api_id=0
+tg.api_hash=YOUR_TELEGRAM_API_HASH
+
+# 3. Optional Release signing config (required only for signed Release APK/AAB builds):
+# keystore.file=path/to/your-release.jks
+# keystore.password=YOUR_KEYSTORE_PASSWORD
+# keystore.alias=YOUR_KEY_ALIAS
+# keystore.aliasPassword=YOUR_KEY_PASSWORD
