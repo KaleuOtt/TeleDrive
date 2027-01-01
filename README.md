@@ -1,121 +1,96 @@
 # TeleDrive
 
+### Your files, your drive.
+
+**TeleDrive** é um aplicativo Android que transforma o Telegram em uma infraestrutura de armazenamento remoto, oferecendo uma experiência de uso inspirada em serviços de armazenamento em nuvem e gerenciadores de arquivos tradicionais.
+
+Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar a infraestrutura de armazenamento do Telegram para desenvolver uma solução pessoal de backup, organização e gerenciamento de arquivos, com uma interface própria e uma experiência semelhante à de um serviço de nuvem.
+
+## Informações do projeto
+
+- **Desenvolvedor:** KaleuOtt
+- **Plataforma:** Android
+- **Linguagem:** Kotlin
+- **Interface:** Jetpack Compose
+- **Integração:** TDLib
+- **Versão atual:** __1.7.0__
+- **Licença:** __Apache License 2.0__
+- **Status:** __Stable — Em desenvolvimento contínuo__
+
+## 🚀 Releases e downloads
+
+As versões disponibilizadas do TeleDrive podem ser encontradas na seção de Releases do projeto.
+
+- **Última versão:** [Baixar TeleDrive](INSERIR_LINK)
+- **Todas as versões:** [Acessar Releases](INSERIR_LINK)
+- **Código-fonte:** [Visualizar no GitHub](INSERIR_LINK)
+
+## Sobre o projeto
+
+A proposta do TeleDrive é permitir que o usuário utilize sua própria conta do Telegram como base para armazenar e acessar arquivos remotamente.
+
+Em vez de utilizar o Telegram apenas como um aplicativo de mensagens, o TeleDrive aproveita seus recursos de armazenamento para oferecer uma experiência mais próxima de um drive pessoal.
+
+O objetivo é proporcionar praticidade para guardar, organizar, visualizar, baixar e gerenciar arquivos, tudo em um único aplicativo Android.
+
+## Principais funcionalidades
+
+- **Armazenamento remoto:** utilização do Telegram como infraestrutura de armazenamento de arquivos.
+- **Backup de arquivos:** envio de arquivos e pastas selecionados para armazenamento remoto.
+- **Backup incremental:** identificação de arquivos já armazenados para evitar novos envios desnecessários, conforme os mecanismos de verificação disponíveis.
+- **Seleção de pastas:** escolha das pastas do dispositivo que serão utilizadas como origem do backup.
+- **Organização de arquivos:** navegação e gerenciamento dos arquivos em uma interface própria.
+- **Gerenciamento de pastas:** criação, organização e movimentação de arquivos e diretórios.
+- **Visualização de mídias:** acesso a imagens, vídeos e outros formatos compatíveis.
+- **Downloads:** recuperação de arquivos armazenados remotamente para o dispositivo.
+- **Histórico de backup:** acompanhamento das operações realizadas.
+- **Gerenciamento de arquivos:** recursos como copiar, recortar, mover, renomear e excluir, conforme as permissões disponíveis.
+- **Interface dedicada:** experiência visual própria, inspirada em gerenciadores de arquivos e serviços de armazenamento em nuvem.
+
+## Inspiração
+
+O TeleDrive também se inspira em aplicativos de computador que permitem utilizar serviços de armazenamento remoto como se fossem unidades de disco ou HDs virtuais.
+
+A ideia é trazer esse conceito para o Android, permitindo que o usuário tenha uma experiência mais próxima de um gerenciador de arquivos com armazenamento remoto integrado.
+
+O projeto adapta esse conceito à infraestrutura do Telegram, desenvolvendo uma interface independente para facilitar o acesso e a organização dos arquivos.
+
+## Desenvolvimento e Vibe Coding
+
+O TeleDrive foi desenvolvido utilizando a abordagem **Vibe Coding**, combinando criatividade, desenvolvimento assistido por inteligência artificial e orientação humana durante o processo de construção do aplicativo.
+
+Ferramentas de inteligência artificial foram utilizadas como apoio para estruturar funcionalidades, desenvolver componentes, analisar problemas, implementar melhorias e evoluir a arquitetura do projeto.
+
+O desenvolvimento foi conduzido de forma iterativa, com definição de requisitos, revisão das implementações e validação das funcionalidades.
+
+A proposta demonstra como o Vibe Coding pode ser utilizado para transformar uma ideia em um projeto de software funcional, mesmo quando o desenvolvimento envolve diferentes tecnologias e áreas de conhecimento.
+
+## Tecnologia
+
+O aplicativo é desenvolvido para Android e utiliza tecnologias do ecossistema Android, incluindo Kotlin, Jetpack Compose e TDLib para integração com o Telegram.
+
+A autenticação é realizada por meio do fluxo de acesso do Telegram, permitindo que o usuário utilize sua própria conta.
+
+O TeleDrive não representa um serviço oficial do Telegram e não possui vínculo, parceria ou afiliação com a empresa. O Telegram é utilizado como infraestrutura externa de armazenamento e comunicação.
+
+## Privacidade e controle
+
+A proposta do TeleDrive é permitir que cada usuário utilize sua própria conta e mantenha controle sobre os arquivos que seleciona para armazenar.
+
+O acesso aos recursos depende das permissões concedidas pelo usuário e das funcionalidades disponibilizadas pelo Telegram e pelo Android.
+
+O projeto não deve ser interpretado como uma garantia de armazenamento permanente, serviço de backup oficial ou substituto de uma estratégia independente de cópias de segurança.
+
+## Objetivo
+
+O objetivo do TeleDrive é explorar uma forma alternativa de armazenamento pessoal, unindo a infraestrutura do Telegram à praticidade de um gerenciador de arquivos.
+
+Mais do que enviar arquivos para uma conversa, a proposta é transformar esse armazenamento em uma experiência organizada, acessível e familiar, semelhante à utilização de um drive na nuvem.
+
+---
+
 **TeleDrive — Your files, your drive.**
 
-Created by **KaleuOtt**.
+Developed by **KaleuOtt**.
 
----
-
-## Overview
-
-**TeleDrive** is an Android application that uses your own **Telegram** account as remote cloud storage infrastructure, delivering a familiar personal drive experience on mobile.
-
-The project was **conceptually inspired** by desktop tools that mount remote storage services as virtual drives, allowing users to browse, organize, and access files as if they were on a local disk.
-
-> **Independence notice:** TeleDrive is an independent project created by **KaleuOtt**. It is **not affiliated with, endorsed by, or officially connected to** Telegram or any of the applications that served as conceptual inspiration.
-
----
-
-## Features
-
-* **Virtual files and folders:** directory browsing with breadcrumbs, name and cached-content search, type and extension filters, multi-field sorting, bulk selection, favorites, folder shortcuts, 30-day virtual trash (without automatically deleting remote Telegram messages), hidden items, and duplicate detection.
-* **Parallel transfers:** up to 7 concurrent deduplicated uploads (configurable), independent concurrent downloads, pause/resume, prioritization, optional speed cap, persistent history, and foreground service notifications.
-* **Smart backup:** scheduled backups via `WorkManager`, multiple SAF source folders, **SHA-256** integrity verification and deduplication, exclusion filters (extensions and size limits), version history, and an optional per-folder **"Delete local files after backup"** toggle (disabled by default, requires confirmation, and only deletes after Telegram upload confirmation + SHA-256 verification).
-* **Complete sharing:** share original single files, multiple selected files (`ACTION_SEND_MULTIPLE`), or entire folders (including subfolders) either **as a collection** or **as a streaming ZIP archive** (`SharePackager`), plus copy private Telegram links (`https://t.me/c/...`).
-* **Universal File Viewer:** automatic format detection via extension, MIME type, and magic bytes with built-in viewers for images, video/audio (Media3 ExoPlayer), PDFs (`PdfRenderer` + text search via `pdfbox-android`), documents (`docx`, `odt`, `epub`, `rtf`, `md`), spreadsheets (`xlsx`, `ods`, `csv`, `tsv`), presentations (`pptx`, `odp`), code/text with syntax highlighting, archives (`zip`, `apk`, `7z`, `tar`, `gz`, `bz2`, `xz`, `rar` v4), and 3D models (`obj`, `stl`, `ply`, `glb`).
-* **Smart thumbnails:** real previews for photos, videos, PDF page 1, and Android `.apk` package icons, with automatic fallback to extension-specific icons when a preview cannot be generated.
-* **Offline & privacy:** cached index and thumbnails for offline browsing, optional PIN and biometric app lock, and direct device-to-Telegram communication via TDLib with no third-party backend servers.
-
----
-
-## Tech Stack
-
-* **Language & UI:** Kotlin, Jetpack Compose, Material 3
-* **Telegram Client:** TDLib (`io.github.tdlib-android:core:0.1.1`)
-* **Media:** AndroidX Media3 ExoPlayer (`1.4.1`)
-* **Background Work:** AndroidX WorkManager (`2.9.1`)
-* **Documents & Archives:** `pdfbox-android` (`2.0.27.0`), Apache `commons-compress` (`1.26.2`), `xz` (`1.9`), `junrar` (`7.5.5`)
-* **Testing:** JUnit 4, `kotlinx-coroutines-test`, `org.json`
-
----
-
-## Requirements
-
-* **Android Studio** (recommended) or CLI with **JDK 17 or 21**
-* **Android SDK 34** (`compileSdk = 34`, `minSdk = 29`, `targetSdk = 34`)
-* Telegram API credentials (`api_id` and `api_hash`) from https://my.telegram.org
-
----
-
-## Setup & Configuration
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/KaleuOtt/TeleDrive.git
-   cd TeleDrive
-   ```
-2. Copy the configuration template:
-   ```bash
-   cp local.properties.example local.properties
-   ```
-3. Fill in `local.properties`:
-   * `sdk.dir` (usually populated automatically by Android Studio);
-   * `tg.api_id` and `tg.api_hash` from your Telegram developer account;
-   * *(Optional, for signed Release builds)* `keystore.file`, `keystore.password`, `keystore.alias`, and `keystore.aliasPassword`.
-
-> **Security:** never commit `local.properties` or any `.jks` / `.keystore` files. They are excluded by `.gitignore`.
-
----
-
-## Build & Test
-
-Run unit tests and build Release APKs + AAB:
-
-```bash
-./gradlew :app:clean :app:testReleaseUnitTest :app:assembleRelease :app:bundleRelease
-```
-
-On Windows PowerShell:
-
-```powershell
-.\gradlew.bat :app:clean :app:testReleaseUnitTest :app:assembleRelease :app:bundleRelease
-```
-
-Generated artifacts:
-* `app/build/outputs/apk/release/app-universal-release.apk` (`arm64-v8a` + `armeabi-v7a`)
-* `app/build/outputs/apk/release/app-arm64-v8a-release.apk` (64-bit Android)
-* `app/build/outputs/apk/release/app-armeabi-v7a-release.apk` (32-bit Android)
-* `app/build/outputs/bundle/release/app-release.aab` (Android App Bundle)
-
----
-
-## Known Limitations
-
-* **Private Telegram links only:** links generated from private channels (`https://t.me/c/...`) require access to the channel inside Telegram. Public web links are not supported without external hosting/backend infrastructure.
-* **RAR5 / encrypted archives:** `junrar` supports unencrypted RAR v4 archives; RAR5 or password-protected archives require an external app.
-* **Legacy binary Office formats (`.doc`, `.xls`, `.ppt`):** handled via hex inspector / external app fallback.
-* **No OCR on scanned PDFs:** PDF text search requires an embedded text layer.
-* **Physical device verification:** automated JVM unit tests pass, but full runtime verification on physical Android devices (TDLib login, SAF permissions, WorkManager cold starts, R8 viewer behavior) should be performed for each release.
-
----
-
-## Privacy & Security
-
-* TeleDrive connects directly from your Android device to Telegram's official servers using TDLib.
-* Your files, sessions, and backups are never sent to any external developer-controlled server.
-* The app does **not** automatically delete remote files from Telegram when items are moved to virtual trash.
-* Local auto-delete after backup is **off by default**, configured per folder, and checks SHA-256 integrity before deleting any local file.
-
----
-
-## Vibe Coding
-
-TeleDrive was built by **KaleuOtt** using AI-assisted software development (*vibe coding*) — combining human direction, product requirements, architecture decisions, testing, and review with AI coding assistance to iterate rapidly and thoroughly.
-
----
-
-## Credits & Licensing
-
-* Created by **KaleuOtt**.
-* Third-party libraries and license notices are documented in [DEPENDENCIES.md](DEPENDENCIES.md) and [NOTICE](NOTICE).
-* **Project License:** pending final selection by the author (all rights reserved until a `LICENSE` file is added).
+Built with Vibe Coding and AI-assisted development.
