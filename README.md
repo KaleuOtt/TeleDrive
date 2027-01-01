@@ -2,9 +2,9 @@
 
 ### Your files, your drive.
 
-**TeleDrive** é um aplicativo Android que transforma o Telegram em uma infraestrutura de armazenamento remoto, oferecendo uma experiência de uso inspirada em serviços de armazenamento em nuvem e gerenciadores de arquivos tradicionais.
+**TeleDrive** é um aplicativo Android que utiliza a infraestrutura do Telegram para oferecer uma experiência de armazenamento remoto, inspirada em serviços de armazenamento em nuvem e gerenciadores de arquivos tradicionais.
 
-Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar a infraestrutura de armazenamento do Telegram para desenvolver uma solução pessoal de backup, organização e gerenciamento de arquivos, com uma interface própria e uma experiência semelhante à de um serviço de nuvem.
+Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar os recursos de armazenamento do Telegram para desenvolver uma solução pessoal de backup, organização e gerenciamento de arquivos, com interface própria e uma experiência semelhante à de um drive na nuvem.
 
 ## Informações do projeto
 
@@ -13,38 +13,39 @@ Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar a infraestrutur
 - **Linguagem:** Kotlin
 - **Interface:** Jetpack Compose
 - **Integração:** TDLib
-- **Versão atual:** __1.7.0__
-- **Licença:** __Apache License 2.0__
-- **Status:** __Stable — Em desenvolvimento contínuo__
+- **Versão atual:** 1.7.0
+- **Licença do código original:** Apache License 2.0
+- **Status:** Em desenvolvimento contínuo e validação.
 
 ## 🚀 Releases e downloads
 
-As versões disponibilizadas do TeleDrive podem ser encontradas na seção de Releases do projeto.
+As versões oficiais disponibilizadas do TeleDrive podem ser encontradas na seção de Releases do GitHub.
 
-- **Última versão:** [Baixar TeleDrive](INSERIR_LINK)
-- **Todas as versões:** [Acessar Releases](INSERIR_LINK)
-- **Código-fonte:** [Visualizar no GitHub](INSERIR_LINK)
+- **Última versão:** [Baixar TeleDrive](https://github.com/KaleuOtt/TeleDrive/releases/latest)
+- **Todas as versões:** [Acessar Releases](https://github.com/KaleuOtt/TeleDrive/releases)
+- **Código-fonte:** [Visualizar no GitHub](https://github.com/KaleuOtt/TeleDrive)
 
 ## Sobre o projeto
 
 A proposta do TeleDrive é permitir que o usuário utilize sua própria conta do Telegram como base para armazenar e acessar arquivos remotamente.
 
-Em vez de utilizar o Telegram apenas como um aplicativo de mensagens, o TeleDrive aproveita seus recursos de armazenamento para oferecer uma experiência mais próxima de um drive pessoal.
+Em vez de utilizar o Telegram apenas como um aplicativo de mensagens, o TeleDrive aproveita sua infraestrutura de armazenamento para proporcionar uma experiência mais próxima de um drive pessoal.
 
-O objetivo é proporcionar praticidade para guardar, organizar, visualizar, baixar e gerenciar arquivos, tudo em um único aplicativo Android.
+O objetivo é oferecer praticidade para armazenar, organizar, visualizar, baixar e gerenciar arquivos, tudo em um único aplicativo Android.
 
 ## Principais funcionalidades
 
-- **Armazenamento remoto:** utilização do Telegram como infraestrutura de armazenamento de arquivos.
+- **Armazenamento remoto:** utilização da infraestrutura do Telegram para armazenar arquivos.
 - **Backup de arquivos:** envio de arquivos e pastas selecionados para armazenamento remoto.
-- **Backup incremental:** identificação de arquivos já armazenados para evitar novos envios desnecessários, conforme os mecanismos de verificação disponíveis.
-- **Seleção de pastas:** escolha das pastas do dispositivo que serão utilizadas como origem do backup.
-- **Organização de arquivos:** navegação e gerenciamento dos arquivos em uma interface própria.
+- **Backup incremental:** identificação de arquivos já armazenados, buscando evitar envios desnecessários.
+- **Seleção de pastas:** escolha das pastas do dispositivo utilizadas como origem do backup.
+- **Organização de arquivos:** navegação e gerenciamento por meio de uma interface própria.
 - **Gerenciamento de pastas:** criação, organização e movimentação de arquivos e diretórios.
 - **Visualização de mídias:** acesso a imagens, vídeos e outros formatos compatíveis.
 - **Downloads:** recuperação de arquivos armazenados remotamente para o dispositivo.
 - **Histórico de backup:** acompanhamento das operações realizadas.
-- **Gerenciamento de arquivos:** recursos como copiar, recortar, mover, renomear e excluir, conforme as permissões disponíveis.
+- **Gerenciamento de arquivos:** recursos como copiar, recortar, mover, renomear e excluir.
+- **Compartilhamento:** possibilidade de compartilhar arquivos e conteúdos compatíveis.
 - **Interface dedicada:** experiência visual própria, inspirada em gerenciadores de arquivos e serviços de armazenamento em nuvem.
 
 ## Inspiração
@@ -61,25 +62,50 @@ O TeleDrive foi desenvolvido utilizando a abordagem **Vibe Coding**, combinando 
 
 Ferramentas de inteligência artificial foram utilizadas como apoio para estruturar funcionalidades, desenvolver componentes, analisar problemas, implementar melhorias e evoluir a arquitetura do projeto.
 
-O desenvolvimento foi conduzido de forma iterativa, com definição de requisitos, revisão das implementações e validação das funcionalidades.
+O desenvolvimento foi conduzido de forma iterativa, com definição de requisitos, revisão das implementações, análise de resultados e validação das funcionalidades.
 
-A proposta demonstra como o Vibe Coding pode ser utilizado para transformar uma ideia em um projeto de software funcional, mesmo quando o desenvolvimento envolve diferentes tecnologias e áreas de conhecimento.
+A concepção do projeto, definição dos objetivos, decisões sobre funcionalidades e direcionamento do desenvolvimento foram conduzidos por **KaleuOtt**, com o auxílio de ferramentas de inteligência artificial.
+
+O TeleDrive demonstra como o desenvolvimento assistido por IA pode contribuir para transformar uma ideia em um projeto de software funcional.
 
 ## Tecnologia
 
-O aplicativo é desenvolvido para Android e utiliza tecnologias do ecossistema Android, incluindo Kotlin, Jetpack Compose e TDLib para integração com o Telegram.
+O aplicativo é desenvolvido para Android e utiliza tecnologias do ecossistema Android, incluindo:
 
-A autenticação é realizada por meio do fluxo de acesso do Telegram, permitindo que o usuário utilize sua própria conta.
+- **Kotlin:** linguagem principal de desenvolvimento.
+- **Jetpack Compose:** construção da interface.
+- **TDLib:** integração com os serviços do Telegram.
+- **Android SDK:** acesso aos recursos e funcionalidades da plataforma Android.
 
-O TeleDrive não representa um serviço oficial do Telegram e não possui vínculo, parceria ou afiliação com a empresa. O Telegram é utilizado como infraestrutura externa de armazenamento e comunicação.
+A autenticação utiliza o fluxo de acesso do Telegram, permitindo que o usuário conecte sua própria conta.
+
+O TeleDrive é um projeto independente, não oficial e sem vínculo, parceria ou afiliação com o Telegram ou seus responsáveis.
+
+O nome Telegram e suas marcas pertencem aos respectivos titulares.
 
 ## Privacidade e controle
 
-A proposta do TeleDrive é permitir que cada usuário utilize sua própria conta e mantenha controle sobre os arquivos que seleciona para armazenar.
+A proposta do TeleDrive é permitir que cada usuário utilize sua própria conta do Telegram e mantenha controle sobre os arquivos selecionados para armazenamento.
 
 O acesso aos recursos depende das permissões concedidas pelo usuário e das funcionalidades disponibilizadas pelo Telegram e pelo Android.
 
-O projeto não deve ser interpretado como uma garantia de armazenamento permanente, serviço de backup oficial ou substituto de uma estratégia independente de cópias de segurança.
+O aplicativo utiliza serviços externos para viabilizar suas funcionalidades, portanto seu funcionamento também está sujeito às políticas, limitações e disponibilidade desses serviços.
+
+O TeleDrive não deve ser interpretado como uma garantia de armazenamento permanente, serviço oficial de backup ou substituto de uma estratégia independente de cópias de segurança.
+
+Recomenda-se manter cópias adicionais dos arquivos importantes em outros locais de armazenamento.
+
+## Licença
+
+O código original do TeleDrive é distribuído sob os termos da **Apache License 2.0**.
+
+As bibliotecas e dependências de terceiros utilizadas pelo projeto permanecem sujeitas às suas respectivas licenças. A licença do TeleDrive não substitui nem altera os termos aplicáveis a esses componentes.
+
+Para mais informações, consulte:
+
+- [LICENSE](LICENSE)
+- [NOTICE](NOTICE)
+- [DEPENDENCIES.md](DEPENDENCIES.md)
 
 ## Objetivo
 
