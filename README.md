@@ -6,6 +6,25 @@
 
 Criado por **KaleuOtt**, o projeto nasceu da ideia de aproveitar a infraestrutura de armazenamento do Telegram para desenvolver uma solução pessoal de backup, organização e gerenciamento de arquivos, com uma interface própria e uma experiência semelhante à de um serviço de nuvem.
 
+## Informações do projeto
+
+- **Desenvolvedor:** KaleuOtt
+- **Plataforma:** Android
+- **Linguagem:** Kotlin
+- **Interface:** Jetpack Compose
+- **Integração:** TDLib
+- **Versão atual:** __[INSERIR VERSÃO]__
+- **Licença:** __[INSERIR LICENÇA]__
+- **Status:** __[INSERIR STATUS DO PROJETO]__
+
+## 🚀 Releases e downloads
+
+As versões disponibilizadas do TeleDrive podem ser encontradas na seção de Releases do projeto.
+
+- **Última versão:** [Baixar TeleDrive](INSERIR_LINK)
+- **Todas as versões:** [Acessar Releases](INSERIR_LINK)
+- **Código-fonte:** [Visualizar no GitHub](INSERIR_LINK)
+
 ## Sobre o projeto
 
 A proposta do TeleDrive é permitir que o usuário utilize sua própria conta do Telegram como base para armazenar e acessar arquivos remotamente.
